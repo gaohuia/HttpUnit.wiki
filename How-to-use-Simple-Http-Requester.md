@@ -31,6 +31,8 @@ POST https://api.myip.com
 Cookie: CountryCode=US
 ```
 
+![POST Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/header.png)
+
 #### Add Query String
 
 ```
@@ -42,4 +44,7 @@ username: Simple Http Requester
 password: 123456
 --
 ```
+
+![Query String Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/add_query_string.png)
+
 
