@@ -1,8 +1,8 @@
 
 * [Get Request](#get-request)
 * [Post Request](#post-request)
-* [Customer Header](#customer-header)
-* [Query String](#query-string)
+* [Customer Header](#add-customer-header)
+* [Query String](#add-query-string)
 * [Upload File](#upload-file)
 
 
