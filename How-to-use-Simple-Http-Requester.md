@@ -8,14 +8,38 @@ How to use Simple Http Requester
 ```
 GET https://api.myip.com
 ```
-![GET Request](./get.png)
 
+![GET Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/get.png)
 
 #### POST Request
 
+```
+POST https://api.myip.com
 
-***
+--
+username: Simple Http Requester
+password:123456
+--
+```
 
-***
+![POST Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/post.png)
 
-***
+#### Add Customer Header
+
+```
+POST https://api.myip.com
+Cookie: CountryCode=US
+```
+
+#### Add Query String
+
+```
+POST https://api.myip.com
+action=show
+
+--
+username: Simple Http Requester
+password: 123456
+--
+```
+
