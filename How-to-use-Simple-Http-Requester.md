@@ -29,6 +29,11 @@ password:123456
 ```
 POST https://api.myip.com
 Cookie: CountryCode=US
+
+--
+username: Simple Http Requester
+password: 123456
+--
 ```
 
 ![POST Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/header.png)
