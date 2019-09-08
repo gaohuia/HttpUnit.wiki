@@ -8,9 +8,7 @@ How to use Simple Http Requester
 ```
 GET https://api.myip.com
 ```
-
-
-***
+![GET Request](./get.png)
 
 
 #### POST Request
