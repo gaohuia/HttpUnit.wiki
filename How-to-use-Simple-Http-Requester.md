@@ -9,7 +9,7 @@ How to use Simple Http Requester
 GET https://api.myip.com
 ```
 
-![GET Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/get.png)
+![GET Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/get.jpg)
 
 #### POST Request
 
