@@ -12,7 +12,7 @@
 GET https://api.myip.com
 ```
 
-Just one request line is needed. And every requests need at least one request line.
+Just one request line is enough. And every requests need at least one request line.
 
 ![GET Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/get.png)
 
