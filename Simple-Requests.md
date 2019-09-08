@@ -1,9 +1,5 @@
-How to use Simple Http Requester
--------------
 
-### Send simple http requests
-
-##### GET Request
+### GET Request
 
 ```
 GET https://api.myip.com
@@ -11,7 +7,7 @@ GET https://api.myip.com
 
 ![GET Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/get.png)
 
-#### POST Request
+### POST Request
 
 ```
 POST https://api.myip.com
@@ -24,7 +20,7 @@ password:123456
 
 ![POST Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/post.png)
 
-#### Add Customer Header
+### Add Customer Header
 
 ```
 POST https://api.myip.com
@@ -38,7 +34,7 @@ password: 123456
 
 ![POST Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/header.png)
 
-#### Add Query String
+### Add Query String
 
 ```
 POST https://api.myip.com
