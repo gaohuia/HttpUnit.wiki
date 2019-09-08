@@ -22,6 +22,16 @@ password:123456
 
 ![POST Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/post.png)
 
+If need to send raw data, we can do it like this:
+
+```
+POST https://api.myip.com
+
+--raw
+{"data": 123}
+--
+```
+
 ### Add Customer Header
 
 ```
