@@ -60,4 +60,22 @@ password: 123456
 
 ![Query String Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/add_query_string.png)
 
+### Upload Files
+
+We just need to add a leading '@' to the post value, Simple Http Requester will recognize the value as a path
+
+```
+POST https://api.myip.com
+Cookie: CountryCode=US
+
+--
+username: Simple Http Requester
+password: 123456
+file: @/Users/tom/images/9.jpg
+--
+```
+
+![Query String Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/upload.png)
+
+
 
