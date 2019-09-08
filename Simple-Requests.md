@@ -3,7 +3,7 @@
 * [Post Request](#post-request)
 * [Customer Header](#add-customer-header)
 * [Query String](#add-query-string)
-* [Upload File](#upload-file)
+* [Upload Files](#upload-files)
 
 
 ### GET Request
