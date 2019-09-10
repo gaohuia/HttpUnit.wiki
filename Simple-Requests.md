@@ -4,6 +4,7 @@
 * [Customer Header](#add-customer-header)
 * [Query String](#add-query-string)
 * [Upload Files](#upload-files)
+* [Comment](#comment)
 
 
 ### GET Request
@@ -84,5 +85,24 @@ file: @/Users/tom/images/9.jpg
 
 ![Query String Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/upload.png)
 
+### Comment
 
+You can add comments almost anywhere. Lines start with // will be recognized as comment. 
 
+```
+// Get My IP
+POST https://api.myip.com
+
+// Add custom headers
+Cookie: CountryCode=US
+
+--
+// Required String
+username: Simple Http Requester
+// Required String
+password: 123456
+// Required File
+file: @/Users/tom/images/9.jpg
+--
+
+```
