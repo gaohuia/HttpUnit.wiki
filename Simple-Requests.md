@@ -112,5 +112,26 @@ file: @/Users/tom/images/9.jpg
 
 We can specific options between request line and body. Each option starts with an (@).
 
+```
+// Get My IP
+POST https://api.myip.com
+
+@auth=basic
+@userpwd=gaohuia:123456
+
+// Add custom headers
+Cookie: CountryCode=US
+
+--
+// Required String
+username: Simple Http Requester
+// Required String
+password: 123456
+// Required File
+file: @/Users/tom/images/9.jpg
+--
+
+```
+
 ![Query String Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/options.png)
 
