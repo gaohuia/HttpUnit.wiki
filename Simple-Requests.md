@@ -4,7 +4,8 @@
 * [Customer Header](#add-customer-header)
 * [Query String](#add-query-string)
 * [Upload Files](#upload-files)
-* [Comment](#comment)
+* [Comments](#comment)
+* [Options](#options)
 
 
 ### GET Request
@@ -106,3 +107,10 @@ file: @/Users/tom/images/9.jpg
 --
 
 ```
+
+### Options
+
+We can specific options between request line and body. Each option starts with an (@).
+
+![Query String Request](https://raw.githubusercontent.com/wiki/gaohuia/SimpleHttpRequester/images/options.png)
+
